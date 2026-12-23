@@ -335,6 +335,7 @@ List of resources (any medium) that caught my attention this year (2025 edition)
   - [12.13. Extended Interview: Anthropic CEO Dario Amodei](#1213-extended-interview-anthropic-ceo-dario-amodei)
   - [12.14. Beyond the 'Matrix' Theory of the Mind — Ezra Klein](#1214-beyond-the-matrix-theory-of-the-mind-ezra-klein)
   - [12.15. State of Agentic Coding #13 — David Kramer, Armin, Ben](#1215-state-of-agentic-coding-13-david-kramer-armin-ben)
+  - [12.16. Writes and Write-Nots — Paul Graham](#1216-writes-and-write-nots-paul-graham)
 <!-- /TOC -->
 
 
@@ -384,6 +385,7 @@ Bookmarking for later, because we started PG managed service starting 2026. http
 ### 1.12. Bridges - by Kent Beck - Software Design: Tidy First?
 * <https://tidyfirst.substack.com/p/bridges>
 important
+
 
 
 
@@ -785,6 +787,7 @@ exactly
 
 
 
+
 ## 3. MAR-2026
 ### 3.1. The AI Vampire. This was an unusually hard post to…
 * <https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163>
@@ -819,6 +822,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 ### 3.9. Rome's Greatest Enemy Part 3 - Bloodbath in Africa
 * <https://youtu.be/Wd-3I9qqLbc>
  * Second Punic War: Scipio's African campaign, fire attack, Battle of Zama 202 BC, fall of Hannibal
+
 
 
 
@@ -1101,6 +1105,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 ### 4.25. Sherry Turkle — We're losing the raw, human part of being with each other
 * <https://www.theguardian.com/science/2013/may/05/rational-heroes-sherry-turkle-mit>
  * <one_line_summary>
+
 
 
 
@@ -1699,6 +1704,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 
 
 
+
 ## 6. JUN-2026
 ### 6.1. The history of servers, the cloud, and what's next — Brian Cantrill — The Pragmatic Engineer
 * <https://www.youtube.com/watch?v=Kn_P9nG0zsA>
@@ -2083,6 +2089,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 
 
 
+
 ## 7. JUL-2026
 ### 7.1. Can We Agree on a Storage/Workload Architecture Taxonomy — Jack Vanlightly
 * <https://jack-vanlightly.com/blog/2026/6/21/can-we-agree-on-a-storage/workload-architecture-taxonomy>
@@ -2188,6 +2195,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 ### 7.25. We Banned AI (Here's Why) — Andrew Kelley on Zig, worse is better
 * <https://www.youtube.com/watch?v=iqddnwKF8HQ>
  * Kelley calls "worse is better" a misnomer — reframes as "less with less" vs "more with more", Zig aims for "more with less"
+
 
 
 
@@ -2485,6 +2493,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 
 
 
+
 ## 9. SEP-2026
 ### 9.1. Pipelined SQL in ClickHouse 26.8 — ClickHouse Blog
 * <https://clickhouse.com/blog/pipelined-sql-26.8>
@@ -2653,6 +2662,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 
 
 
+
 ## 10. OCT-2026
 ### 10.1. Agents Don't Need Memory, They Need Documentation — Kevin Liao
 * <https://liao.gg/blog/agents-dont-need-memory>
@@ -2718,6 +2728,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 ### 10.16. Public Lecture Series: Terence Tao — American Inst. of Mathematics
 * <https://aimath.org/videos/terry-tao-pl/>
  * Terence Tao public lecture (AIM)
+
 
 
 
@@ -2853,6 +2864,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 
 
 
+
 ## 12. DEC-2026
 ### 12.1. Coding is solved: Now what do we do? — Simon Willison
 * <https://youtu.be/izuAcwXLDso>
@@ -2915,3 +2927,7 @@ As-of-now, the most essential piece on the impact of AI on the quality of mind
 ### 12.15. State of Agentic Coding #13 — David Kramer, Armin, Ben
 * <https://www.youtube.com/watch?v=f2myfCwnxg4>
  * Season 2 opener; bubble debate, a lot of LLM use is entertainment, PR quantity, MTS titles
+
+### 12.16. Writes and Write-Nots — Paul Graham
+* <https://paulgraham.com/writes.html>
+ * AI will make writing optional; most people will lose the ability to write, and with it to think clearly
