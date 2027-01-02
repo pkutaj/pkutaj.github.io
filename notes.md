@@ -23,7 +23,5 @@ reflections on computers + culture
 {% for n in m.items %}
 <h3 id="{{ n.slug }}">{{ mi }}.{{ forloop.index }}. <a href="{{ n.url | relative_url }}">{{ n.title }}</a></h3>
 
-{{ n.date | date: "%Y-%m-%d" }}
-
 {% endfor %}
 {% endfor %}
