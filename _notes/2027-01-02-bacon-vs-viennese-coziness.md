@@ -8,7 +8,7 @@ summary: Current Francis Bacon exhibition at the Albertina, Vienna, as a slap in
 ![Francis Bacon, Three Studies for Figures at the Base of a Crucifixion (1944)]({{ "/assets/notes/2027-01-02-bacon-three-studies.jpg" | relative_url }})
 
 I went to see the current Francis Bacon exhibition at the Albertina in Vienna.
-It is the anti-Viennese mainstream, again.
+It is, again, the anti-Viennese mainstream.
 The mainstream is Viennese coziness embodied in
 
 - the sweet, melodic tunes of the New Year's Concert
