@@ -15,6 +15,8 @@ The mainstream is Viennese coziness embodied in
 - the nostalgic continuity of material culture
 - sweetness as the main cultural value
 
+![Me in front of a Francis Bacon painting at the Albertina, Picasso | Bacon]({{ "/assets/notes/2027-01-02-albertina-bacon-me.png" | relative_url }})
+
 Bacon is a 'slap in the face of public taste', to borrow the Russian Futurists' 1912 phrase.
 
 The studies for the '44 triptych
