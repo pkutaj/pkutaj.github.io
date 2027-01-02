@@ -9,7 +9,7 @@ layout: home
  | blog:           | [medium.com/@pavolkutaj](https://medium.com/@pavolkutaj) |
  | location:       | Brno, Czech Republic (working 100% remotely)             |
 
-### NOW (Q3/2026)
+### NOW (Q1/2027)
 * Working on ClickHouse observability:
     * Both meeting customers where they are (Grafana) 
     * And promoting ClickStack as a competing stack
