@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Picasso | Bacon at the Albertina vs. Viennese coziness
+title: on bacon in vienna26
 date: 2027-01-02
 summary: Albertina's Picasso | Bacon (until 31 Jan 2027) as a slap in the face of Viennese sweetness
 ---
