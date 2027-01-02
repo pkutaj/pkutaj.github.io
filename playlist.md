@@ -12,9 +12,19 @@ List of resources (any medium) that caught my attention this year (2027 edition)
 
 <!-- TOC -->
 
+- 1. JAN-2027
+  - [1.1. Francis Bacon — The South Bank Show (1985)](https://www.youtube.com/watch?v=6fw64RT7Rw4)
+  - [1.2. Stories of Art: Francis Bacon — Triumph and Tragedy, Part 3](https://www.youtube.com/watch?v=WRdaR_stj2w)
 <!-- /TOC -->
 
 {% comment %}
 
+
+## 1. JAN-2027
+### 1.1. Francis Bacon — The South Bank Show (1985)
+* <https://www.youtube.com/watch?v=6fw64RT7Rw4>
+
+### 1.2. Stories of Art: Francis Bacon — Triumph and Tragedy, Part 3
+* <https://www.youtube.com/watch?v=WRdaR_stj2w>
 
 {% endcomment %}
