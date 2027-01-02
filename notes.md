@@ -8,6 +8,15 @@ reflections on computers + culture
 
 {% assign notes = site.notes | sort: "date" | reverse %}
 {% assign months = notes | group_by_exp: "n", "n.date | date: '%b-%Y'" %}
+<!-- TOC -->
+{% for m in months %}
+- [{{ m.name | upcase }}](#{{ m.name | downcase }})
+{% for n in m.items %}
+  - [{{ n.date | date: "%Y-%m-%d" }} — {{ n.title }}](#{{ n.slug }})
+{% endfor %}
+{% endfor %}
+<!-- /TOC -->
+
 {% for m in months %}
 <h2 id="{{ m.name | downcase }}">{{ m.name | upcase }}</h2>
 
