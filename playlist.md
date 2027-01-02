@@ -14,3 +14,7 @@ List of resources (any medium) that caught my attention this year (2027 edition)
 
 <!-- /TOC -->
 
+{% comment %}
+
+
+{% endcomment %}

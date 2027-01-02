@@ -145,17 +145,18 @@ def renumber(sections):
 
 
 def build_toc(sections):
+    """Compact list: month = plain text, entry = link straight to the source URL."""
     lines = []
     for s in sections:
-        heading = f"{s['num']}. {s['title']}"
-        slug = slugify(heading)
-        lines.append(f"- [{heading}](#{slug})\n")
+        lines.append(f"- {s['num']}. {s['title']}\n")
         for entry in s["entries"]:
             m = re.match(r"### (\d+)\.(\d+)\. (.+)", entry["heading"])
             if m:
                 e_heading = f"{m.group(1)}.{m.group(2)}. {m.group(3).strip()}"
-                e_slug = slugify(e_heading)
-                lines.append(f"  - [{e_heading}](#{e_slug})\n")
+                if entry["url"]:
+                    lines.append(f"  - [{e_heading}]({entry['url']})\n")
+                else:
+                    lines.append(f"  - {e_heading}\n")
     return lines
 
 
@@ -177,6 +178,14 @@ def consolidate(filepath, target_month=None):
 
     if toc_start is None or toc_end is None:
         sys.exit("ERROR: <!-- TOC --> markers not found")
+
+    # The stored entries live inside a Liquid comment (not rendered on the page)
+    all_lines = [l for l in all_lines if l.strip() not in ("{% comment %}", "{% endcomment %}")]
+    for i, line in enumerate(all_lines):
+        if line.strip() == "<!-- TOC -->":
+            toc_start = i
+        elif line.strip() == "<!-- /TOC -->":
+            toc_end = i
 
     preamble = all_lines[: toc_start + 1]   # up to and including <!-- TOC -->
     suffix_start = all_lines[toc_end:]       # from <!-- /TOC --> onward
@@ -213,7 +222,8 @@ def consolidate(filepath, target_month=None):
             body_lines.append(entry["heading"])
             body_lines.extend(entry["body"])
 
-    output = preamble + ["\n"] + toc_lines + ["<!-- /TOC -->\n"] + body_lines
+    output = (preamble + ["\n"] + toc_lines + ["<!-- /TOC -->\n"]
+              + ["\n{% comment %}\n"] + body_lines + ["\n{% endcomment %}\n"])
 
     with open(filepath, "w") as f:
         f.writelines(output)
