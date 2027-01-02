@@ -4,7 +4,7 @@ title: notes
 permalink: /notes/
 ---
 
-on computers and culture
+reflections on computers + culture
 
 <!-- TOC -->
 {% assign notes = site.notes | sort: "date" | reverse %}
