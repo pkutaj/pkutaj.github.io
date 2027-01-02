@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Francis Bacon at the Albertina vs. Viennese coziness
+title: Picasso | Bacon at the Albertina vs. Viennese coziness
 date: 2027-01-02
-summary: Current Francis Bacon exhibition at the Albertina, Vienna, as a slap in the face of Viennese sweetness
+summary: Albertina's Picasso | Bacon (until 31 Jan 2027) as a slap in the face of Viennese sweetness
 ---
 
 ![Francis Bacon, Three Studies for Figures at the Base of a Crucifixion (1944)]({{ "/assets/notes/2027-01-02-bacon-three-studies.jpg" | relative_url }})
 
-I went to see the current Francis Bacon exhibition at the Albertina in Vienna.
+I went to see *Picasso | Bacon* at the Albertina in Vienna (18 Sep 2026 – 31 Jan 2027) [4].
 It is, again, the anti-Viennese mainstream.
 The mainstream is Viennese coziness embodied in
 
@@ -37,5 +37,6 @@ See Kent Beck's latest Substack on making 'the genie' follow human needs [3].
 - [1] Tony Judt, *Postwar* (2005), epilogue "From the House of the Dead"
 - [2] Albert Camus, *The Myth of Sisyphus* (1942)
 - [3] <https://substack.com/@kentbeck/p-227280644>
+- [4] <https://www.albertina.at/en/exhibitions/picasso-bacon/>
 
 [← all notes]({{ "/notes/" | relative_url }})
