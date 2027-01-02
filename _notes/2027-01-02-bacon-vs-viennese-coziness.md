@@ -2,7 +2,7 @@
 layout: page
 title: on bacon in vienna26
 date: 2027-01-02
-summary: Albertina's Picasso | Bacon (until 31 Jan 2027) as a slap in the face of Viennese sweetness
+summary: Albertina, Picasso | Bacon, until 31 Jan 2027
 ---
 
 ![Francis Bacon, Three Studies for Figures at the Base of a Crucifixion (1944)]({{ "/assets/notes/2027-01-02-bacon-three-studies.jpg" | relative_url }})
