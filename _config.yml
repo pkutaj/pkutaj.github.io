@@ -47,3 +47,8 @@ paginate: 10
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
