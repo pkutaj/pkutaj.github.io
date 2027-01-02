@@ -1,13 +1,14 @@
 ---
 layout: page
-title: Bacon vs. Viennese coziness
+title: Francis Bacon at the Albertina vs. Viennese coziness
 date: 2027-01-02
-summary: Vienna's Bacon 2026/27 exhibition as a slap in the face of Viennese sweetness
+summary: Current Francis Bacon exhibition at the Albertina, Vienna, as a slap in the face of Viennese sweetness
 ---
 
 ![Francis Bacon, Three Studies for Figures at the Base of a Crucifixion (1944)]({{ "/assets/notes/2027-01-02-bacon-three-studies.jpg" | relative_url }})
 
-I went to see the anti-Viennese mainstream again.
+I went to see the current Francis Bacon exhibition at the Albertina in Vienna.
+It is the anti-Viennese mainstream, again.
 The mainstream is Viennese coziness embodied in
 
 - the sweet, melodic tunes of the New Year's Concert
