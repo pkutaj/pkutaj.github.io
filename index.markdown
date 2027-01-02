@@ -6,7 +6,6 @@ layout: home
  |-----------------|----------------------------------------------------------|
  | email:          | [pkutaj@gmail.com](mailto:pkutaj@gmail.com)              |
  | web:            | [pavol.kutaj.com](https://pavol.kutaj.com)               |
- | blog:           | [medium.com/@pavolkutaj](https://medium.com/@pavolkutaj) |
  | location:       | Brno, Czech Republic (working 100% remotely)             |
 
 ### NOW (Q1/2027)
