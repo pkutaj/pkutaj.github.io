@@ -4,19 +4,27 @@ title: notes
 permalink: /notes/
 ---
 
-Short notes (with images), newest first.
+Short notes (with images), grouped by month, newest first.
 Each entry opens as its own page.
 
 <!-- TOC -->
 {% assign notes = site.notes | sort: "date" | reverse %}
-{% for n in notes %}
-- [{{ n.date | date: "%Y-%m-%d" }} — {{ n.title }}](#{{ n.date | date: "%Y-%m-%d" }})
+{% assign months = notes | group_by_exp: "n", "n.date | date: '%b-%Y'" %}
+{% for m in months %}
+- [{{ m.name | upcase }}](#{{ m.name | downcase }})
+{% for n in m.items %}
+  - [{{ n.date | date: "%Y-%m-%d" }} — {{ n.title }}](#{{ n.slug }})
+{% endfor %}
 {% endfor %}
 <!-- /TOC -->
 
-{% for n in notes %}
-## {{ n.date | date: "%Y-%m-%d" }}
-### [{{ n.title }}]({{ n.url | relative_url }})
+{% for m in months %}
+<h2 id="{{ m.name | downcase }}">{{ m.name | upcase }}</h2>
+
+{% for n in m.items %}
+<h3 id="{{ n.slug }}">{{ n.date | date: "%Y-%m-%d" }} — <a href="{{ n.url | relative_url }}">{{ n.title }}</a></h3>
+
 {% if n.summary %}* {{ n.summary }}{% endif %}
 
+{% endfor %}
 {% endfor %}
