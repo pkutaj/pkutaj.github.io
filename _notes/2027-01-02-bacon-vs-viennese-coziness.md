@@ -5,8 +5,6 @@ date: 2027-01-02
 summary: Albertina, Picasso | Bacon, until 31 Jan 2027
 ---
 
-![Francis Bacon, Three Studies for Figures at the Base of a Crucifixion (1944)]({{ "/assets/notes/2027-01-02-bacon-three-studies.jpg" | relative_url }})
-
 I went to see *Picasso | Bacon* at the Albertina in Vienna (18 Sep 2026 – 31 Jan 2027) [4].
 It is, again, the anti-Viennese mainstream.
 The mainstream is Viennese coziness embodied in
@@ -15,7 +13,7 @@ The mainstream is Viennese coziness embodied in
 - the nostalgic continuity of material culture
 - sweetness as the main cultural value
 
-![Me in front of a Francis Bacon painting at the Albertina, Picasso | Bacon]({{ "/assets/notes/2027-01-02-albertina-bacon-me.png" | relative_url }})
+![Me in front of a Francis Bacon painting at the Albertina]({{ "/assets/notes/2027-01-02-albertina-bacon-me.png" | relative_url }})
 
 Bacon is a 'slap in the face of public taste', to borrow the Russian Futurists' 1912 phrase.
 
