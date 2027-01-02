@@ -2,7 +2,6 @@
 layout: page
 title: on bacon in vienna26
 date: 2027-01-02
-summary: Albertina, Picasso | Bacon, until 31 Jan 2027
 ---
 
 I went to see *Picasso | Bacon* at the Albertina in Vienna (18 Sep 2026 – 31 Jan 2027) [4].

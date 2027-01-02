@@ -4,6 +4,8 @@ title: notes
 permalink: /notes/
 ---
 
+on computers and culture
+
 <!-- TOC -->
 {% assign notes = site.notes | sort: "date" | reverse %}
 {% assign months = notes | group_by_exp: "n", "n.date | date: '%b-%Y'" %}
